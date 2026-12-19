@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html>
 <head>
@@ -5,37 +6,61 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <style>
 body{font-family:Arial;background:#111;color:white;margin:0;padding:0;text-align:center}
-.header{background:#c9a227;color:#111;padding:30px 20px}
-.header h1{margin:0;font-size:32px}
-.box{max-width:600px;margin:auto;padding:20px}
-.card{background:#222;padding:20px;border-radius:15px;margin:15px 0;text-align:left}
-.price{float:right;color:#c9a227;font-weight:bold}
-.btn{background:#25D366;color:white;padding:12px 20px;border-radius:8px;text-decoration:none;display:inline-block;margin:5px}
-.btn2{background:#c9a227;color:#111;padding:12px 20px;border-radius:8px;text-decoration:none;display:inline-block;margin:5px}
+.header{background:#f5b301;color:black;padding:25px 15px}
+.header h1{margin:0;font-size:30px}
+.header p{margin:5px 0}
+.box{padding:15px;max-width:600px;margin:auto}
+.card{background:#1e1e1e;padding:15px;border-radius:12px;margin:10px 0;text-align:left;display:flex;justify-content:space-between;align-items:center}
+.card b{font-size:17px}
+.card span{color:#f5b301;font-weight:bold;font-size:17px}
+.card small{color:#bbb}
+h2{color:#f5b301}
+.btn{background:#25D366;color:white;border:none;padding:14px;width:100%;border-radius:10px;font-weight:bold;font-size:16px;margin:8px 0;cursor:pointer}
+.backbtn{background:#f5b301;color:black;border:none;padding:13px;width:100%;border-radius:10px;font-weight:bold;font-size:16px;margin:8px 0;cursor:pointer}
+.hiddenbox{display:none;background:#222;padding:15px;border-radius:10px;margin:8px 0}
+.wabtn{background:#25D366;color:white;display:block;text-align:center;padding:13px;border-radius:10px;font-weight:bold;text-decoration:none;margin:6px 0}
+a{text-decoration:none}
 </style>
 </head>
 <body>
+
 <div class="header">
-<h1>✂️ SHARP CUT</h1>
-<p>Barber Shop - Damanko, Ghana</p>
-<p>Look Sharp, Feel Sharp</p>
+<h1>✂️ Sharp Cut Barber Shop</h1>
+<p>📍 Damanko, Ghana</p>
+<p>Look Sharp, Feel Sharp!</p>
 </div>
+
 <div class="box">
 <h2>Our Services & Prices</h2>
-<div class="card"><b>💈 Haircut</b><span class="price">GH₵ 30</span><br>Clean fade, taper & styling</div>
-<div class="card"><b>🧔 Beard Trim & Shave</b><span class="price">GH₵ 20</span><br>Sharp beard shape & clean shave</div>
-<div class="card"><b>💈 Haircut + Beard</b><span class="price">GH₵ 45</span><br>Full package - best value</div>
-<div class="card"><b>👶 Kids Haircut</b><span class="price">GH₵ 25</span><br>Gentle & neat cut for kids</div>
-<div class="card"><b>✨ Dye / Colour</b><span class="price">GH₵ 40</span><br>Black dye & colour styling</div>
+
+<div class="card"><div><b>💈 Haircut</b><br><small>Clean & neat cut</small></div><span>GH₵ 30</span></div>
+<div class="card"><div><b>🧔 Haircut & Beard</b><br><small>Full package - best value</small></div><span>GH₵ 45</span></div>
+<div class="card"><div><b>👦 Kids Haircut</b><br><small>Gentle & neat cut for kids</small></div><span>GH₵ 25</span></div>
+<div class="card"><div><b>✨ Dye / Colour</b><br><small>Black dye & colour styling</small></div><span>GH₵ 40</span></div>
 
 <h2>Opening Hours</h2>
 <p>Mon - Sat: 8:00am - 8:00pm<br>Sunday: 1:00pm - 6:00pm</p>
 
 <h2>Book Now</h2>
 <p>Book your chair on WhatsApp - fast & easy!</p>
-<a class="btn" href="https://wa.me/">📱 Book on WhatsApp</a><br>
-<a class="btn2" href="https://danielbitoba-tech.github.io/My-CV/">← Back to My CV</a>
-<p style="margin-top:20px">© 2026 Sharp Cut Barber Shop - Damanko</p>
+
+<!-- CONTACT HIDDEN UNTIL PRESS -->
+<button class="btn" onclick="showBook()">📱 Book on WhatsApp</button>
+<div id="bookBox" class="hiddenbox">
+<p style="margin:0;color:#bbb">Our WhatsApp number is private. Press below to book:</p>
+<b style="font-size:22px">0553066672</b><br>
+<a class="wabtn" href="https://wa.me/233553066672?text=Hello%20Sharp%20Cut,%20I%20want%20to%20book%20a%20chair" target="_blank">Open WhatsApp to Book</a>
 </div>
+
+<a href="https://danielbitoba-tech.github.io/My-CV/" target="_blank"><button class="backbtn">← Back to My CV</button></a>
+
+<p style="color:#888;font-size:13px">© 2026 Sharp Cut Barber Shop - Damanko</p>
+</div>
+
+<script>
+function showBook(){
+document.getElementById('bookBox').style.display='block';
+}
+</script>
 </body>
 </html>
